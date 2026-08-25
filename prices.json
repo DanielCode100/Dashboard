@@ -1,20 +1,20 @@
 {
   "meta": {
-    "updated": "2026-08-17",
+    "updated": "2026-08-25",
     "nota": "Precios públicos de mercado. Actualización automática semanal (lunes). Fuentes: Yahoo Finance, Binance, KuCoin, datos.gov.co (TRM oficial)."
   },
   "prices": {
-    "VOO": 710.88,
-    "QQQ": 730.41,
-    "BND": 72.15,
-    "META": 569.64,
-    "SPY": 773.33,
-    "BTC": 64393.68,
-    "ETH": 1908.92,
-    "BNB": 605.52,
-    "XRP": 1.0011,
-    "ICP": 2.252,
-    "XAUT": 4396.24,
-    "USD_COP": 3128.65
+    "VOO": 704.02,
+    "QQQ": 710.72,
+    "BND": 72.67,
+    "META": 570.05,
+    "SPY": 765.91,
+    "BTC": 78247.53,
+    "ETH": 2427.99,
+    "BNB": 691.76,
+    "XRP": 1.4308,
+    "ICP": 2.362,
+    "XAUT": 4644.31,
+    "USD_COP": 3056.51
   }
 }
